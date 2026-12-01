@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# データ（SIGNATE規約：再配布しない）
+*.csv
+train2/
+test/
+submission.csv
+nltk_data/
